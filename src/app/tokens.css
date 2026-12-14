@@ -1,0 +1,105 @@
+/*
+ * AMIR's design tokens. The only file with raw colours, sizes and type values:
+ * everything else uses the semantic tokens (--color-*, --space-*, --text-*, --radius-*).
+ * Design rationale: openspec/changes/visual-redesign/design.md.
+ */
+
+@layer tokens {
+  :root {
+    /* --- Primitives: a classic marketplace look (yellow bar, blue actions, white page). Never used directly by components. */
+    --amarillo: #fff159; /* the top bar */
+    --amarillo-hondo: #f5dd00; /* current section on the bar */
+    --gris-pagina: #f5f5f5; /* hover and quiet fills */
+    --blanco: #ffffff;
+    --carbon: #1a1a1a;
+    --carbon-suave: #333333; /* text on the yellow bar */
+    --gris-texto: #5f5f5f;
+    --gris-linea: #e0e0e0; /* hairlines */
+    --gris-borde: #8c8c8c; /* control borders, >= 3:1 */
+    --azul: #2968c8; /* actions, links, focus (5.4:1 under white text) */
+    --azul-velo: #e3edfb;
+    --verde: #00753a;
+    --verde-velo: #e5f6ec;
+    --naranja: #a14b00;
+    --naranja-velo: #fff0e6;
+    --rojo: #c21f33;
+    --rojo-velo: #fde8ea;
+
+
+    /* --- Semantic tokens. Light only, like the marketplace: no dark theme. */
+    color-scheme: light;
+    --color-page: var(--blanco);
+    --color-fill: var(--gris-pagina); /* quiet fills: neutral badges, empty photos, hover */
+    --color-surface: var(--blanco);
+    --color-text: var(--carbon);
+    --color-text-muted: var(--gris-texto);
+    --color-line: var(--gris-linea);
+    --color-control-border: var(--gris-borde);
+    --color-accent: var(--azul);
+    --color-accent-soft: var(--azul-velo);
+    --color-action: var(--azul);
+    --color-on-action: var(--blanco);
+    --color-chrome: var(--amarillo);
+    --color-chrome-active: var(--amarillo-hondo);
+    --color-on-chrome: var(--carbon-suave);
+    --color-ok: var(--verde);
+    --color-ok-soft: var(--verde-velo);
+    --color-low: var(--naranja);
+    --color-low-soft: var(--naranja-velo);
+    --color-out: var(--rojo);
+    --color-out-soft: var(--rojo-velo);
+    --color-photo-bg: var(--blanco);
+    --color-focus: var(--azul);
+
+    /* --- Type: Nunito Sans throughout (closest free match to Proxima Nova); scale ratio 1.25. */
+    --font-display: var(--font-nunito), "Proxima Nova", system-ui, sans-serif;
+    --font-text: var(--font-nunito), "Proxima Nova", system-ui, sans-serif;
+    --text-xs: 0.8125rem; /* 13 */
+    --text-sm: 0.875rem; /* 14 */
+    --text-md: 1rem; /* 16 */
+    --text-lg: 1.25rem; /* 20 */
+    --text-xl: 1.5625rem; /* 25 */
+    --text-2xl: 1.9375rem; /* 31 */
+    --text-3xl: 2.4375rem; /* 39 */
+    --text-4xl: 3.0625rem; /* 49 */
+    --leading-figure: 0.9; /* the big stock numeral */
+    --leading-none: 1; /* the wordmark */
+    --leading-tight: 1.15;
+    --leading-text: 1.5;
+    --weight-regular: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --tracking-sku: 0.04em;
+    --tracking-display: -0.01em;
+    --underline-offset: 0.2em;
+
+    /* --- Space (4px grid), radius by hierarchy, sizes. */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-7: 3rem;
+    --space-8: 4rem;
+    --radius-control: 6px;
+    --radius-panel: 8px;
+    --radius-pill: 999px;
+    --border-hairline: 1px;
+    --focus-ring: 2px;
+    --target-min: 2.5rem; /* 40px; WCAG 2.2 asks 24 */
+    --target-touch: 2.75rem; /* 44px on touch screens */
+    --tabbar-height: 3.75rem;
+    --icon-size: 1.375rem;
+    --rail-width: 15rem;
+    --content-max: 70rem;
+    --photo-sm: 2.25rem;
+    --photo-md: 3rem;
+    --photo-lg: 10rem;
+    --tally-bottle: 0.75rem;
+    --tally-bottle-lg: 1.5rem;
+    --tally-gap: 2px;
+    --badge-dot: 0.45em;
+    --duration-fill: 240ms;
+  }
+}

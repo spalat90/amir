@@ -1,0 +1,19 @@
+{
+  "id": "MLA1500000001",
+  "title": "Perfume Y Eau De Parfum 50 Ml",
+  "status": "active",
+  "sub_status": [],
+  "available_quantity": 1,
+  "permalink": "https://articulo.mercadolibre.com.ar/MLA-1500000001-perfume-y-edp-50-ml-_JM",
+  "thumbnail": "http://http2.mlstatic.com/D_123-I.jpg",
+  "pictures": [
+    { "id": "123-MLA", "url": "http://http2.mlstatic.com/D_NQ_NP_123-F.jpg", "secure_url": "https://http2.mlstatic.com/D_NQ_NP_123-F.jpg" },
+    { "id": "456-MLA", "url": "http://http2.mlstatic.com/D_NQ_NP_456-F.jpg", "secure_url": "https://http2.mlstatic.com/D_NQ_NP_456-F.jpg" }
+  ],
+  "seller_custom_field": "OLD-SKU",
+  "attributes": [
+    { "id": "BRAND", "value_name": "Marca X" },
+    { "id": "SELLER_SKU", "value_name": "XY-EDP-50" }
+  ],
+  "variations": []
+}

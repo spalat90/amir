@@ -1,0 +1,8 @@
+schema: spec-driven
+
+context: |
+  AMIR: external stock manager for a perfume seller on Mercado Libre.
+  Tech stack: Next.js 16 (App Router, Cache Components), TypeScript strict, Supabase (PostgreSQL 17, Auth, RLS) + Drizzle, deployed on Vercel, Vitest, pnpm.
+  Architecture: DDD bounded contexts (access, inventory, later marketplace), hexagonal, vertical slices; see CLAUDE.md.
+  Physical stock is the source of truth; every stock change records a movement in the same transaction.
+  UI copy and routes in Spanish (Argentina); code, specs and commits in English.
