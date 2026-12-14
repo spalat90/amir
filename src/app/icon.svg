@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- AMIR's icon: a perfume bottle on the app's yellow bar. -->
+  <rect width="64" height="64" rx="14" fill="#fff159"/>
+  <rect x="24" y="5" width="16" height="12" rx="2" fill="#333333"/>
+  <rect x="27" y="17" width="10" height="5" fill="#333333" opacity=".75"/>
+  <rect x="12" y="22" width="40" height="36" rx="5" fill="#2968c8"/>
+  <path d="M17 26h4v26h-4z" fill="#ffffff" opacity=".3"/>
+  <rect x="22" y="33" width="24" height="14" rx="1.5" fill="#ffffff"/>
+  <rect x="26" y="38.5" width="16" height="3" rx="1.5" fill="#2968c8"/>
+</svg>
