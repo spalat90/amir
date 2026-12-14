@@ -41,5 +41,6 @@
 ## 6. Deploy to Vercel with Supabase
 
 - [x] 6.1 Document in `README.md` the production setup: Supabase project (region, sign-ups off, owner user, direct vs pooler URLs), `DATABASE_URL=<direct> pnpm db:migrate`, and the Vercel project with its three variables and region. Verify a `pnpm build` with production-like env vars succeeds locally
-- [ ] 6.2 With the owner: create the Supabase project and owner user, run the migrations against it, create and link the Vercel project (`vercel link`, the owner runs `! vercel login`), set the env vars, and deploy. Verify the deployment URL answers
+- [x] 6.2 With the owner: create the Supabase project and owner user, run the migrations against it, create and link the Vercel project (`vercel link`, the owner runs `! vercel login`), set the env vars, and deploy. Verify the deployment URL answers
+  - Done 2026-12-14: Supabase project `amir database` (us-east-1), 6 migrations applied with RLS on every table; Vercel project `amir` linked to GitHub, functions in `iad1`, https://amir-peach-three.vercel.app answers (`/inventario` → 307 to `/ingresar`, `/ingresar` 200)
 - [ ] 6.3 Production smoke test: a visit without a session redirects to `/ingresar`; the owner signs in, creates a product, changes its stock and sees the movement; a second test user sees none of it and is then deleted. Record the result in the README's "Checked in production" note
