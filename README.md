@@ -81,7 +81,8 @@ macOS password the first time.
    | `NEXT_PUBLIC_SUPABASE_URL` | `https://<ref>.supabase.co` |
    | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | the publishable key |
 
-3. **Settings → Functions → Region**: São Paulo (`gru1`), next to the database.
+3. Nothing else to set by hand: `vercel.json` pins the functions to São Paulo (`gru1`), next to
+   the database, and installs with the pnpm version in `package.json` (`corepack enable`).
 4. Deploy (`git push`, or `pnpm dlx vercel --prod`).
 5. Back in Supabase, **Authentication → URL Configuration → Site URL**: the Vercel URL.
 
