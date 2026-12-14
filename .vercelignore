@@ -1,0 +1,8 @@
+# Never upload local env files or data from this machine: Vercel's variables are the only config.
+.env*
+!.env.example
+/var/
+/certificates/
+/supabase/.temp/
+/.next/
+/node_modules/
